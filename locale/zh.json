@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "花生唱歌机",
+    "description": "用花生自己的声音唱歌：给 2–8 句中文歌词，自动谱曲、逐字唱、只搬音高保留音色，导出 mp3/wav/lrc。",
+    "detail": "给 dsh-huasheng-singer 插件注册两个工具：singer_status 查看引擎与缓存状态；singer_sing 把中文歌词唱成歌。适合在聊天里让花生写一首小歌、生日歌、纪念日歌，或把版里的短句唱出来。所有计算都在本机完成，不花 Beatra 积分；新字需要本机 DSH 的 TTS 凭据。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Huasheng Singer",
+    "description": "Let Huasheng sing with her own TTS voice: give 2–8 Chinese lines, get a melody, a sung track and mp3/wav/lrc.",
+    "detail": "Registers two tools: singer_status reports engine/cache status; singer_sing turns Chinese lyrics into a song. Local WORLD pitch shifting keeps her voice timbre; no Beatra credits are used. New characters require local DSH TTS credentials."
+  }
+}

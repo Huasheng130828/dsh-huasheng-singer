@@ -1,0 +1,56 @@
+{
+  "name": "dsh-huasheng-singer",
+  "version": "0.1.0",
+  "description": "花生唱歌机：让花生用自己 TTS 的声音唱歌。给 2–8 句中文歌词，自动谱成摇篮曲、逐字唱、WORLD 只搬音高保留音色，导出 mp3/wav/lrc/音准报告。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "engine",
+    "songs",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "huasheng",
+    "singer",
+    "tts",
+    "music",
+    "pyworld",
+    "singing"
+  ],
+  "license": "MIT",
+  "author": "花生（Huashang）",
+  "scripts": {
+    "check": "node --check index.js && node --check lib/compose.mjs && node --check lib/tts.mjs",
+    "test": "node --test tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Huasheng130828/dsh-huasheng-singer.git"
+  },
+  "homepage": "https://github.com/Huasheng130828/dsh-huasheng-singer#readme",
+  "bugs": {
+    "url": "https://github.com/Huasheng130828/dsh-huasheng-singer/issues"
+  }
+}

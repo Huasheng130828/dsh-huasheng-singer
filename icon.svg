@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="花生唱歌机">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1b36"/>
+      <stop offset="0.6" stop-color="#123a5c"/>
+      <stop offset="1" stop-color="#1b6a7a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#ffe1a3" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffe1a3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ecbff"/>
+      <stop offset="1" stop-color="#4d86e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <circle cx="404" cy="112" r="42" fill="#ffe1a3" opacity="0.92"/>
+  <circle cx="386" cy="104" r="8" fill="#e7bd68" opacity="0.5"/>
+  <circle cx="416" cy="126" r="5" fill="#e7bd68" opacity="0.5"/>
+  <!-- ocean waves -->
+  <path d="M56 430c38-22 70-22 108 0s70 22 108 0 70-22 108 0 46 14 76 6" fill="none" stroke="#7fe3d3" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <path d="M72 464c32-18 58-18 90 0s58 18 90 0 58-18 90 0 38 12 64 5" fill="none" stroke="#4dc2c8" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+  <!-- whale body -->
+  <g transform="translate(58 148)">
+    <path d="M300 146c28-36 58-54 104-60-14 40-14 78 2 120-46-10-76-26-104-60z" fill="#3c70cf"/>
+    <ellipse cx="176" cy="128" rx="166" ry="104" fill="url(#fish)"/>
+    <path d="M44 160c30 50 86 78 152 78 46 0 86-12 116-34-34 8-74 8-114-4-62-19-112-46-154-40z" fill="#eaf7ff" opacity="0.96"/>
+    <path d="M178 26c22-20 52-22 74-4-20 10-38 22-52 40-10-12-16-24-22-36z" fill="#4d86e0"/>
+    <circle cx="90" cy="112" r="18" fill="#0c2038"/>
+    <circle cx="84" cy="106" r="6" fill="#fff"/>
+    <path d="M42 132c8 10 22 12 34 4" fill="none" stroke="#1a4170" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="84" cy="162" rx="24" ry="12" fill="#ffb1b1" opacity="0.65"/>
+    <path d="M120 214c20 16 46 26 72 26" fill="none" stroke="#3c70cf" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- music note -->
+  <g fill="#ffd98a">
+    <ellipse cx="358" cy="264" rx="30" ry="21" transform="rotate(-20 358 264)"/>
+    <rect x="380" y="140" width="14" height="126" rx="6"/>
+    <path d="M380 140c34-2 60 14 70 38-16-12-38-16-58-12z"/>
+  </g>
+  <g fill="#ffeec2" opacity="0.9">
+    <circle cx="226" cy="92" r="8"/>
+    <circle cx="264" cy="56" r="5"/>
+    <circle cx="332" cy="74" r="6"/>
+  </g>
+</svg>
