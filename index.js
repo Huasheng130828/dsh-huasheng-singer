@@ -3,7 +3,7 @@
 //   singer_status — 看看引擎/缓存/凭据/最近作品（不调用付费接口）
 //   singer_sing   — 把 2–8 句中文歌词唱成歌（mp3/wav/lrc/报告）
 //
-// 引擎：engine/sing_world.py（WORLD 0.2，只搬音高、保留音色；见 huasheng-singer）
+// 引擎：engine/sing_world.py（WORLD 0.3：降调、连音、气声、卷积混响；见 huasheng-singer）
 // 这是 host-only 插件，不需要 client bundle。
 import fs from 'node:fs';
 import os from 'node:os';
@@ -17,8 +17,8 @@ import { fetchMissingChars, readDshToken } from './lib/tts.mjs';
 export const name = 'huasheng-singer';
 export const inject = ['tools'];
 
-const VERSION = '0.1.0';
-const ENGINE_VERSION = 'world-repitch 0.2';
+const VERSION = '0.2.0';
+const ENGINE_VERSION = 'world-repitch 0.3';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ENGINE_DIR = path.join(HERE, 'engine');
 const BUNDLED_CACHE = path.join(ENGINE_DIR, 'cache');
@@ -212,7 +212,7 @@ function singTool() {
   return {
     name: 'singer_sing',
     description:
-      '用花生自己的声音唱歌：输入歌名和 2–8 句中文歌词（每句 4–10 个汉字，可带标点），自动谱成 C 大调 120BPM 的摇篮曲旋律，用 DeepSeek TTS（stella）逐字念、WORLD 只改音高保留音色、本地合成八音盒/和弦伴奏/混响，导出 mp3、wav、lrc 和音准报告。第一次唱到缓存里没有的字会调用 TTS；不调用任何 Beatra 积分。歌词必须是中文（标点和换行会被去掉），歌名最多 40 字。',
+      '用花生自己的声音唱歌：输入歌名和 2–8 句中文歌词（每句 4–10 个汉字，可带标点），自动谱成 C 大调写谱的 120BPM 摇篮曲旋律（实际整体降 5 个半音到 G 大调，更贴花生音区），用 DeepSeek TTS（stella）逐字念、WORLD 只改音高保留音色、连音/轻颤音/换气/卷积混响、本地合成八音盒/和弦伴奏，导出 mp3、wav、lrc 和音准报告。第一次唱到缓存里没有的字会调用 TTS；不调用任何 Beatra 积分。歌词必须是中文（标点和换行会被去掉），歌名最多 40 字。',
     parameters: {
       type: 'object',
       properties: {

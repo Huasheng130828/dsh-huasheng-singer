@@ -1,7 +1,7 @@
 {
   "name": "dsh-huasheng-singer",
-  "version": "0.1.0",
-  "description": "花生唱歌机：让花生用自己 TTS 的声音唱歌。给 2–8 句中文歌词，自动谱成摇篮曲、逐字唱、WORLD 只搬音高保留音色，导出 mp3/wav/lrc/音准报告。",
+  "version": "0.2.0",
+  "description": "花生唱歌机：让花生用自己 TTS 的声音唱歌。给 2–8 句中文歌词，自动谱成摇篮曲、逐字唱、WORLD 0.3 降 5 个半音 + 连音 + 轻颤音 + 卷积混响，导出 mp3/wav/lrc/音准报告。",
   "type": "module",
   "main": "index.js",
   "exports": {

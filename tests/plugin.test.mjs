@@ -49,7 +49,7 @@ test('singer_status：只读，返回引擎/缓存信息（本机）', async () 
   const status = await tools.get('singer_status').execute({}, {});
   assert.equal(status.ok, true);
   assert.equal(status.plugin, 'huasheng-singer');
-  assert.equal(status.version, '0.1.0');
+  assert.equal(status.version, '0.2.0');
   assert.ok(status.cachedChars >= 35, '首次运行要自动 seed 内置缓存');
   assert.equal(status.ttsToken, true);
   assert.ok(status.recentOutputs.length <= 5);
